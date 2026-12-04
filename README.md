@@ -26,11 +26,9 @@ Python tools for watching moving robots: color tracking with a camera, a warning
 
 ```mermaid
 flowchart LR
-    A["Camera frame"] --> B["HSV color mask"] --> C["Clean up<br/>(blur, open)"] --> D["Blobs and their size"]
-    D --> E["Z = focal × real size / size in pixels"]
-    D --> F["Match to last frame's IDs"]
-    E --> G["X, Y, Z and direction"]
-    F --> G
+    A["Camera frame"] --> B["HSV color mask"] --> C["Blobs"]
+    C --> D["Z from size"] --> F["X, Y, Z + arrow"]
+    C --> E["Match IDs"] --> F
 ```
 
 - The mask keeps pixels in one HSV color range (blue by default; red needs two ranges, because red sits at both ends of the hue circle).
