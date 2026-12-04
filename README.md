@@ -3,8 +3,8 @@
 Python tools for watching moving robots: color tracking with a camera, a warning when two objects are about to touch, and a ROS 2 node that finds robots close to a collision from the positions a GPS server sends.
 
 <p>
-  <img src="docs/images/multi_tracking.gif" alt="Two balloons tracked with ID, X, Y, Z and a direction arrow" width="420">
-  <img src="docs/images/color_collision.gif" alt="A red and a blue object get a near-collision, then a collision warning" width="420">
+  <img src="docs/images/multi_tracking.gif" alt="Two balloons tracked with ID, X, Y, Z and a direction arrow" width="400">
+  <img src="docs/images/color_collision.gif" alt="A red and a blue object get a near-collision, then a collision warning" width="400">
 </p>
 
 *Left: `Tracking/Multiple_Tracking.py`. Right: `Color Collision/Color_Collision.py`. Both run unchanged on a made-up test video (see [How the images were made](#how-the-images-were-made)).*
