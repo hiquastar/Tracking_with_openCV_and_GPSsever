@@ -39,7 +39,7 @@ HIST_LEN           = 20           # history buffer per track
 FORGET_SECONDS     = 1.0          # drop track if unseen this long
 
 # Logging (set None to disable)
-CSV_PATH = "C:\\Users\\Mezin\\OneDrive - Högskolan i Halmstad\\Skrivbordet\\Pose_log_MT.csv"   # e.g., "multi_balloon_log.csv"
+CSV_PATH = None                  # e.g. "multi_balloon_log.csv" to save a log
 
 # ================== HELPERS ==================
 def find_blobs(mask, min_area=MIN_AREA):

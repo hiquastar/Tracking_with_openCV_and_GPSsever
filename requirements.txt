@@ -1,0 +1,8 @@
+# Core: every script
+opencv-python
+numpy
+
+# Optional: 3D arrow view in 3D_Detection_and_Tracking.py
+# open3d
+
+# matrix_gps_ros2.py needs ROS 2 (rclpy, std_msgs), installed with ROS 2 itself
