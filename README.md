@@ -25,7 +25,7 @@ Python tools for watching moving robots: color tracking with a camera, a warning
 ### Color tracking and distance
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["Camera frame"] --> B["HSV color mask"] --> C["Blobs"]
     C --> D["Z from size"] --> F["X, Y, Z + arrow"]
     C --> E["Match IDs"] --> F
