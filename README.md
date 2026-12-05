@@ -81,3 +81,7 @@ To find `FOCAL_PIX`: hold the balloon at a known distance `Z`, read its size in 
 ## How the images were made
 
 No real camera footage is used. A short script drew a test video (blue balloons, a red and a blue block), and the scripts above ran on it **without changes**: only the window was replaced by saving frames. The Z values are therefore made-up numbers. The GPS figure calls `detect_collisions()` from `matrix_gps_ros2.py` on five made-up robot positions.
+
+## License
+
+[MIT](LICENSE), © 2025 Quang Hieu Tran.
